@@ -3,7 +3,7 @@
 [![pdf](https://img.shields.io/badge/PDF-Download-blue.svg)](data/fiji-exercises-book.pdf)
 
 # Fiji Exercises Collection
-<strong>By the <a href="https://iac.hms.harvard.edu/" target="_blank">Image Analysis Collaboratory</a> @ Harvard Medical School</strong>
+<strong>By the <a href="https://hms-iac.github.io/iac-archive/" target="_blank">Image Analysis Collaboratory</a> @ Harvard Medical School</strong>
 
 
 <p>
