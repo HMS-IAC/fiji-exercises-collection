@@ -1,4 +1,4 @@
-!/bin/bash
+#!/bin/bash
 
 # Build the PDF
 jupyter-book build . --builder pdfhtml
